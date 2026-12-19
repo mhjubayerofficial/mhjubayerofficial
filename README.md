@@ -25,11 +25,11 @@ I'm building my career in **defensive security** — understanding networks and 
 
 - 🏆 Bronze Award, 2025 World Vocational College Skills Competition (Mechanical Design and Manufacturing, joint team) — [the story](https://mhjubayercyber.blogspot.com/2026/12/from-chuadanga-to-wuhan-to-changzhou.html)
 - 🎤 Third Prize, 2025 "I Love Changzhou" Chinese Speech Contest for International Students (preliminary round)
-- 🇨🇳 Chinese Language Programme, Wuhan Technical University (2025) — HSK 2
+- 🇨🇳 Chinese Language Programme, Wuhan Technical University (2025) — HSK 3
 
 ## Languages
 
-Bengali (native) · English (fluent) · Chinese (HSK 2)
+Bengali (native) · English (fluent) · Chinese (HSK 3)
 
 ## Connect
 
