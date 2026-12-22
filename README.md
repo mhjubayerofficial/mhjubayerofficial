@@ -4,6 +4,17 @@ Aspiring cybersecurity professional and Computer Network and Protocol Technology
 
 I'm building my career in **defensive security** — understanding networks and protocols deeply, analysing logs, detecting attacks, and writing clean tools that help defenders spot problems early.
 
+## Tools I've built (all with live demos, all run in your browser)
+
+| Tool | What it does | Demo |
+| --- | --- | --- |
+| [Log Sentinel](https://github.com/mhjubayerofficial/log-sentinel) | Flags SSH brute-force attempts and success-after-failures sign-ins in auth logs | [Try it](https://mhjubayerofficial.github.io/log-sentinel/) |
+| [Security Headers Checker](https://github.com/mhjubayerofficial/security-headers-checker) | Grades pasted CSP, HSTS, framing and cookie headers with plain-English fixes | [Try it](https://mhjubayerofficial.github.io/security-headers-checker/) |
+| [Phishing URL Checker](https://github.com/mhjubayerofficial/phishing-url-checker) | Explains @ tricks, brand-in-subdomain fakes, punycode and typosquats — never fetches the link | [Try it](https://mhjubayerofficial.github.io/phishing-url-checker/) |
+| [Subnet Calculator](https://github.com/mhjubayerofficial/subnet-calculator) | CIDR breakdown, network/broadcast, usable hosts, private vs public classification | [Try it](https://mhjubayerofficial.github.io/subnet-calculator/) |
+
+61 automated tests across these tools, and every demo runs 100% client-side — nothing you paste is uploaded anywhere.
+
 ## What I'm building
 
 - **Log analysis & detection** — tools that find brute-force attempts and suspicious sign-ins in auth logs
