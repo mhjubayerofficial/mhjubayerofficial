@@ -16,7 +16,7 @@
 
 ## 🧰 Tools I've built — try them live
 
-> Every demo runs **100% in your browser**. Nothing you paste is uploaded anywhere. **61 automated tests** across the four tools.
+> Every demo runs **100% in your browser**. Nothing you paste is uploaded anywhere. **74 automated tests** across the five tools.
 
 | Tool | What it does | Demo |
 | --- | --- | --- |
@@ -24,6 +24,7 @@
 | 🔒 [**Security Headers Checker**](https://github.com/mhjubayerofficial/security-headers-checker) | Grades pasted CSP, HSTS, framing and cookie headers with plain-English fixes | [▶ Try it](https://mhjubayerofficial.github.io/security-headers-checker/) |
 | 🎣 [**Phishing URL Checker**](https://github.com/mhjubayerofficial/phishing-url-checker) | Explains @ tricks, brand-in-subdomain fakes, punycode and typosquats — never fetches the link | [▶ Try it](https://mhjubayerofficial.github.io/phishing-url-checker/) |
 | 🌐 [**Subnet Calculator**](https://github.com/mhjubayerofficial/subnet-calculator) | CIDR breakdown, network/broadcast, usable hosts, private vs public classification | [▶ Try it](https://mhjubayerofficial.github.io/subnet-calculator/) |
+| 🧯 [**IOC Defanger**](https://github.com/mhjubayerofficial/ioc-defanger) | Makes malicious IPs/domains/URLs/emails safe to share in reports — and refangs them back | [▶ Try it](https://mhjubayerofficial.github.io/ioc-defanger/) |
 
 ---
 
