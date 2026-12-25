@@ -16,11 +16,11 @@
 
 ## 🧰 Tools I've built — try them live
 
-> Every demo runs **100% in your browser**. Nothing you paste is uploaded anywhere. **91 automated tests** across the six tools.
+> Every demo runs **100% in your browser**. Nothing you paste is uploaded anywhere. **101 automated tests** across the six tools.
 
 | Tool | What it does | Demo |
 | --- | --- | --- |
-| 🛡️ [**Log Sentinel**](https://github.com/mhjubayerofficial/log-sentinel) | Flags SSH brute-force attempts and the scary one — a successful login right after many failures | [▶ Try it](https://mhjubayerofficial.github.io/log-sentinel/) |
+| 🛡️ [**Log Sentinel**](https://github.com/mhjubayerofficial/log-sentinel) | Flags SSH brute-force attempts, successful logins after many failures, and web scanning (404s, `/.env` probes, scanner user-agents) in Apache/Nginx logs | [▶ Try it](https://mhjubayerofficial.github.io/log-sentinel/) |
 | 🔒 [**Security Headers Checker**](https://github.com/mhjubayerofficial/security-headers-checker) | Grades pasted CSP, HSTS, framing and cookie headers with plain-English fixes | [▶ Try it](https://mhjubayerofficial.github.io/security-headers-checker/) |
 | 🎣 [**Phishing URL Checker**](https://github.com/mhjubayerofficial/phishing-url-checker) | Explains @ tricks, brand-in-subdomain fakes, punycode and typosquats — never fetches the link | [▶ Try it](https://mhjubayerofficial.github.io/phishing-url-checker/) |
 | 🌐 [**Subnet Calculator**](https://github.com/mhjubayerofficial/subnet-calculator) | CIDR breakdown, network/broadcast, usable hosts, private vs public classification | [▶ Try it](https://mhjubayerofficial.github.io/subnet-calculator/) |
